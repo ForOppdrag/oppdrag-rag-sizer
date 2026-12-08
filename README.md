@@ -34,3 +34,8 @@ Oppdrag RAG Sizer est un outil gratuit de dimensionnement des infrastructures RA
 
 ## License
 Apache-2.0 for source code. Oppdrag trademarks are not granted by the code license.
+
+
+
+[![Launch RAG Sizer](https://img.shields.io/badge/Launch-RAG_Sizer-C16A3E?style=for-the-badge&logo=github&logoColor=white)](https://foroppdrag.github.io/oppdrag-rag-sizer/)
+
