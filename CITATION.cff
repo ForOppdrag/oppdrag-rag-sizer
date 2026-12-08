@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Oppdrag RAG Sizer"
+authors:
+  - name: "Oppdrag.tech"
+version: 0.1.0
+license: Apache-2.0
+url: "https://oppdrag.tech/"
